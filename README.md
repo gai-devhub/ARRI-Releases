@@ -25,11 +25,11 @@
 
 Choose the installer for your operating system (or browse all versions on the [**Releases page**](https://github.com/gai-devhub/ARRI-Releases/releases)):
 
-| Platform | Direct Download | How to Install |
+| Platform | Installer | Quick Install |
 | :--- | :--- | :--- |
-| **macOS** *(Apple Silicon)* | [**Download `.dmg`**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI-0.1.0-macos-arm64.dmg) | Open the `.dmg` and drag **ARRI.app** into **Applications**. |
-| **Windows** *(64-bit)* | [**Download `.exe`**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_x64-setup.exe) · [**`.msi`**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_x64_en-US.msi) | Run the installer and launch **ARRI** from the Start Menu. |
-| **Linux** *(x86_64)* | [**Download `.AppImage`**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_amd64.AppImage) · [**`.deb`**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_amd64.deb) | `chmod +x ARRI*.AppImage && ./ARRI*.AppImage` or `sudo dpkg -i ARRI*.deb`. |
+| **macOS** · Apple Silicon | [**Download DMG**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI-0.1.0-macos-arm64.dmg) | Open DMG & drag **ARRI.app** to **Applications** |
+| **Windows** · 64-bit | [**Download EXE**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_x64-setup.exe) · [MSI](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_x64_en-US.msi) | Run setup & launch **ARRI** from the Start Menu |
+| **Linux** · x86_64 | [**Download AppImage**](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_amd64.AppImage) · [DEB](https://github.com/gai-devhub/ARRI-Releases/releases/latest/download/ARRI_0.1.0_amd64.deb) | Run `chmod +x` on AppImage, or install via `dpkg -i` |
 
 > **First-launch note:**
 > - **macOS**: If macOS mentions an unidentified developer, right-click **ARRI.app** in Applications and choose **Open** once.
