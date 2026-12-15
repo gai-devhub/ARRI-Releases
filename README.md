@@ -49,12 +49,8 @@ Choose the installer for your operating system (or browse all versions on the [*
 
 ## Quick Setup
 
-1. **Install [Ollama](https://ollama.com/download)** and pull the recommended local reasoning model:
-   ```bash
-   ollama pull qwen2.5:7b
-   ```
-   *(On 8 GB RAM machines, you can use `ollama pull qwen2.5:3b` for lighter memory usage.)*
-2. **Launch ARRI** — On first launch, ARRI automatically downloads its local speech recognition and voice synthesis models into your private per-user folder:
+1. **Install and launch ARRI** using the installer for your operating system above — no terminal commands required.
+2. **Automatic first-launch setup** — On first launch, ARRI automatically sets up the local Ollama engine and downloads its private voice (`whisper.cpp` + Piper TTS) and reasoning (`qwen2.5:7b`) models into your per-user folder:
    - **macOS**: `~/Library/Application Support/ARRI`
    - **Windows**: `%LOCALAPPDATA%\ARRI`
    - **Linux**: `~/.local/share/arri`
