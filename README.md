@@ -22,7 +22,7 @@ Get the latest installer from the [**Releases page**](https://github.com/gai-dev
 
 1. **Local LLM Runtime**: Install [Ollama](https://ollama.com/download) and pull the default local model:
    ```bash
-   ollama pull qwen2.5:1.5b
+   ollama pull qwen2.5:7b
    ```
 2. **Launch ARRI**: On first launch, ARRI automatically downloads the lightweight local speech recognition and voice synthesis models into your private user data folder:
    - **macOS**: `~/Library/Application Support/ARRI`
