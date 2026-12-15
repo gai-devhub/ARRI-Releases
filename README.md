@@ -66,8 +66,8 @@ Choose the installer for your operating system (or browse all versions on the [*
 
 | Requirement | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **Operating System** | macOS 14+ (Apple Silicon), Windows 10/11 (64-bit), Ubuntu 22.04+ | Latest OS release |
-| **Memory (RAM)** | 8 GB *(with `qwen2.5:3b`)* | 16 GB+ *(with `qwen2.5:7b`)* |
+| **OS** | macOS 14+, Windows 10/11, Ubuntu 22.04+ | Latest release |
+| **Memory** | 8 GB RAM (`qwen2.5:3b`) | 16 GB+ RAM (`qwen2.5:7b`) |
 | **Storage** | 4 GB free | 8 GB+ free |
 
 ---
